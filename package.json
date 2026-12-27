@@ -1,6 +1,6 @@
 {
   "name": "@zerone-ai/agent-core",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "TypeScript runtime for tool-calling agents with streaming and checkpoint recovery across model providers",
   "type": "module",
   "main": "./dist/index.js",

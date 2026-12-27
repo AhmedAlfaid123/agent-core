@@ -1,5 +1,8 @@
 # @zerone-ai/agent-core
 
+[![npm version](https://img.shields.io/npm/v/@zerone-ai/agent-core)](https://www.npmjs.com/package/@zerone-ai/agent-core)
+[![license](https://img.shields.io/npm/l/@zerone-ai/agent-core)](https://github.com/AhmedAlfaid123/agent-core/blob/main/LICENSE)
+
 TypeScript runtime for tool-using agents. Connect a Vercel AI SDK model or provide an `LLM`; runs can stream, pause for approval, and recover from checkpoints.
 
 ## Contents
@@ -11,6 +14,7 @@ TypeScript runtime for tool-using agents. Connect a Vercel AI SDK model or provi
 - [Tool approval](#tool-approval)
 - [Checkpoint recovery](#checkpoint-recovery)
 - [Additional features](#additional-features)
+- [Links](#links)
 
 ## Install
 
@@ -149,3 +153,10 @@ if (result.status === 'interrupted') {
 - **Memory:** set `memory: true` for in-memory storage, or provide a `MemoryStore` for application-managed persistence.
 - **Context controls:** use `limits`, `contextLimit`, and `contextCompaction` to bound or summarize runs.
 - **Multi-agent:** expose an agent as a tool with `agent.asTool()`.
+
+## Links
+
+- **Repository:** https://github.com/AhmedAlfaid123/agent-core
+- **Issues:** https://github.com/AhmedAlfaid123/agent-core/issues
+- **Changelog:** [CHANGELOG.md](https://github.com/AhmedAlfaid123/agent-core/blob/main/CHANGELOG.md)
+- **License:** [MIT](https://github.com/AhmedAlfaid123/agent-core/blob/main/LICENSE) — Copyright (c) 2026 Zerone AI
