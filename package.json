@@ -1,0 +1,76 @@
+{
+  "name": "@zerone-ai/agent-core",
+  "version": "4.0.0",
+  "description": "TypeScript runtime for tool-calling agents with streaming and checkpoint recovery across model providers",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ai-sdk": {
+      "types": "./dist/ai-sdk.d.ts",
+      "import": "./dist/ai-sdk.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "check-types": "tsc --noEmit",
+    "test": "npm run build && node tests/run.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "agent-runtime",
+    "typescript",
+    "llm",
+    "tool-calling",
+    "streaming",
+    "multi-agent",
+    "human-in-the-loop",
+    "checkpoint-recovery",
+    "vercel-ai-sdk",
+    "structured-output",
+    "context-compaction",
+    "skills",
+    "mcp"
+  ],
+  "author": "Zerone Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AhmedAlfaid123/agent-core.git"
+  },
+  "homepage": "https://github.com/AhmedAlfaid123/agent-core#readme",
+  "bugs": {
+    "url": "https://github.com/AhmedAlfaid123/agent-core/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "fast-glob": "^3.3.3",
+    "gray-matter": "^4.0.3",
+    "hookable": "^6.1.2",
+    "js-tiktoken": "^1.0.21",
+    "jsonrepair": "^3.15.0",
+    "p-limit": "^7.3.3"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "ai": "^7.0.184",
+    "typescript": "^5.3.3",
+    "zod": "^4.6.5"
+  }
+}
